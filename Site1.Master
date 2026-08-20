@@ -1,0 +1,36 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.Master.cs" Inherits="Real_portfolio.Site1" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> - Samikshya's Portfolio</title>
+    <link href="CSS/SiteMaster.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <nav>
+            <div class="logo">Samikshya</div>
+            <ul>
+                <li><a href="Default.aspx">Home</a></li>
+                <li><a href="About.aspx">About</a></li>
+                <li><a href="Skills.aspx">Skills</a></li>
+                <li><a href="Project.aspx">Projects</a></li>
+                <li><a href="Contact.aspx">Contact</a></li>
+            </ul>
+        </nav>
+
+        <asp:ContentPlaceHolder ID="MainContent" runat="server">
+        </asp:ContentPlaceHolder>
+
+        <footer>
+            <p>&copy; 2026 Samikshya </p>
+        </footer>
+
+    </form>
+</body>
+</html>
